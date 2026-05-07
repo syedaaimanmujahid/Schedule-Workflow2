@@ -1,0 +1,13 @@
+name: Schedule Workflow
+
+on: 
+  schedule:
+    - cron: "0 0 * * *"
+
+jobs:
+  run-sscript:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Show Message
+        run: echo "Schedule Workflow"
